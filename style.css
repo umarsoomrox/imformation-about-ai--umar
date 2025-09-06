@@ -1,0 +1,27 @@
+
+body{height: auto;
+margin: 0%;
+place-items: center;
+}
+.text-changer {
+    height: 40px;
+    padding: 10px;
+    border: radius 8px; 
+    display: flex;
+    color: black;
+    font-family: serif;,san-serif
+    font-weight: 500;
+    font: 25px;
+    box-sizing::content-box;
+}
+.intro-text{
+    ..margin-top:2px;
+}.roles-conatiner{
+    overflow: hidden;
+    position: relative;
+}
+h1{
+    background-color: rgb(255, 0, 144);
+}
+body{background-color: transparent;}
+
